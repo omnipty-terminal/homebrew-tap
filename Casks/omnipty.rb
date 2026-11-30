@@ -1,6 +1,6 @@
 cask "omnipty" do
-  version "0.10.0"
-  sha256 "12fe00a6c23497832f10f66ffe06e8f933588de9ae0ad00d9ca2ccb0fca82cf3"
+  version "0.10.1"
+  sha256 "f9416baba08d504f8cd15332faf620a861cd06628491ed1c5e5a20ac8ae47346"
 
   url "https://downloads.omnipty.com/omnipty/#{version}/OmniPTY-#{version}.dmg"
   name "OmniPTY"
